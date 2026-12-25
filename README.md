@@ -10,6 +10,4 @@ Business's marker is a Qwen 3 0.6B GGUF served from [SemiLunarz/0264-marker-v5-g
 
 If Business ever moves back onto the files here, this section should be deleted.
 
-## How they are loaded
-
-Each folder holds the model split into parts, plus a `parts.json` that lists those files with their SHA-256. The page fetches `parts.json`, checks each part against its hash, then loads them. The pages that use these files are in the Fresh repo, under `subjects/own-ai/`.
+`parts.json` in each folder lists its files with their SHA-256. The pages that use them are in the Fresh repo, `subjects/own-ai/`.
